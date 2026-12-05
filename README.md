@@ -18,10 +18,10 @@ DeepSeek Shell 桌面版 —— 基于 Electron 的本地 DeepSeek API 对话客
 
 ## 下载（Windows x64）
 
-前往 [Releases](https://github.com/207739/DeepSeek-chat/releases) 下载：
+- [NSIS 安装包（Setup）](https://github.com/207739/DeepSeek-chat/releases/download/v1.0.0/DeepSeek.Shell.Setup.1.0.0.exe)
+- [ZIP 绿色版](https://github.com/207739/DeepSeek-chat/releases/download/v1.0.0/DeepSeek.Shell.-1.0.0-win.zip)
 
-- `DeepSeek Shell 桌面版 Setup 1.0.0.exe` — NSIS 安装包，可自定义安装目录，创建桌面与开始菜单快捷方式。
-- `DeepSeek Shell 桌面版-1.0.0-win.zip` — 绿色版，解压即用，无需每次启动时解压。
+也可打开 [Releases 页面](https://github.com/207739/DeepSeek-chat/releases/tag/v1.0.0) 查看说明。
 
 ## 开发
 
@@ -31,7 +31,7 @@ npm start        # 开发运行
 npm run dist     # 构建 NSIS 安装包 + ZIP 绿色版
 ```
 
-> 注意：本环境设置 `ELECTRON_RUN_AS_NODE=1`，启动 Electron 前需 `env -u ELECTRON_RUN_AS_NODE`。
+> 注意：本环境设置 `ELECTRON_RUN_AS_NODE=1`，启动 Electron 前需 `env -u ELECTRON_RUN_AS_NODE`，否则无法启动图形界面。
 
 ## 许可证
 
