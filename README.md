@@ -1,6 +1,6 @@
 # DeepSeek-chat
 
-DeepSeek Shell 桌面版 —— 基于 Electron 的本地 DeepSeek API 对话客户端。
+基于`@Nixer`作者的Android应用的客户端。Windows x64 构建。
 
 ## 定位
 
