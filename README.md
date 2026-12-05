@@ -1,2 +1,38 @@
 # DeepSeek-chat
-DeepSeek Shell 桌面版：基于 Electron 的本地 DeepSeek API 对话客户端。支持 OpenAI/Anthropic 流式接口、会话管理与搜索、记忆与技能、内置提示词、上下文压缩、PDF/图片离线 OCR 附件、安全存储 API Key、导入导出，以及可切换的官网增强模式。发布页提供 Windows x64 NSIS 安装包与 ZIP 绿色版。
+
+DeepSeek Shell 桌面版 —— 基于 Electron 的本地 DeepSeek API 对话客户端。
+
+## 定位
+
+把 DeepSeek 的 API 能力封装成桌面应用：本地管理会话、提示词、附件和密钥，同时提供可切换的官网增强模式。不是简单的网页壳，而是一套带持久化存储、离线 OCR 和流式响应处理的完整客户端。
+
+## 功能
+
+- **流式对话**：支持 OpenAI Chat Completions、OpenAI Responses、Anthropic Messages 三种 SSE 接口格式。
+- **会话管理**：多会话、标题搜索、新建/切换、停止生成。
+- **附件处理**：拖放导入 PDF 与图片；pdfjs-dist 提取 PDF 文本；tesseract.js 离线 OCR，随包携带中文/英文语言数据。
+- **上下文增强**：记忆、技能系统、内置提示词、一键上下文压缩。
+- **数据安全**：API Key 使用 Electron safeStorage 加密；存档原子写入并滚动备份；支持导入导出。
+- **官网增强模式**：独立持久化 partition 加载 chat.deepseek.com，隔离世界桥接，页面无法接触原生 API；Ctrl+Shift+M 与 API 模式互切。
+- **桌面体验**：三栏布局、深浅主题、原生菜单、快捷键、中文界面。
+
+## 下载（Windows x64）
+
+前往 [Releases](https://github.com/207739/DeepSeek-chat/releases) 下载：
+
+- `DeepSeek Shell 桌面版 Setup 1.0.0.exe` — NSIS 安装包，可自定义安装目录，创建桌面与开始菜单快捷方式。
+- `DeepSeek Shell 桌面版-1.0.0-win.zip` — 绿色版，解压即用，无需每次启动时解压。
+
+## 开发
+
+```bash
+npm install
+npm start        # 开发运行
+npm run dist     # 构建 NSIS 安装包 + ZIP 绿色版
+```
+
+> 注意：本环境设置 `ELECTRON_RUN_AS_NODE=1`，启动 Electron 前需 `env -u ELECTRON_RUN_AS_NODE`。
+
+## 许可证
+
+MIT
