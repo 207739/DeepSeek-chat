@@ -33,6 +33,10 @@ npm run dist     # 构建 NSIS 安装包 + ZIP 绿色版
 
 > 注意：本环境设置 `ELECTRON_RUN_AS_NODE=1`，启动 Electron 前需 `env -u ELECTRON_RUN_AS_NODE`，否则无法启动图形界面。
 
-## 许可证
+## 许可与著作权
 
-MIT
+本项目全部内容（包括但不限于源代码、文档、配置文件、构建脚本、内置提示词及相关材料）统一采用 **GNU Affero General Public License, Version 3（AGPL-3.0-only）** 授权。完整条款见 [LICENSE](LICENSE)。
+
+该许可依据不因 GitHub 仓库的公开或私有状态而改变；即使仓库暂未公开，仍按 AGPL-3.0-only 执行。
+
+本项目内置提示词（包括 `assets/builtin_prompt_full.txt` 及其合并前的原始提示词文本）的著作权人为 **@Ulysses**。提示词作为本项目内容的一部分，同样依 AGPL-3.0-only 授权。其他内容的版权归各自作者所有。完整声明见 [NOTICE](NOTICE)。
